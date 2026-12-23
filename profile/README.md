@@ -1,6 +1,6 @@
-﻿<div align="center">
+<div align="center">
 
-<img src="assets/banner.svg" alt="Uptropic â€” Continuous monitoring, instant notifications." width="100%" />
+<img src="profile/assets/banner.svg" alt="Uptropic — Continuous monitoring, instant notifications." width="100%" />
 
 <br />
 <br />
@@ -21,21 +21,21 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>âš¡ Second-by-second monitoring</h3>
-      <p>HTTP, API and transaction checks alongside TCP, UDP, DNS, SSL chain, domain expiry, Docker, ping, heartbeat and blacklist monitoring â€” all from a distributed network of 12 global regions.</p>
+      <h3>⚡ Second-by-second monitoring</h3>
+      <p>HTTP, API and transaction checks alongside TCP, UDP, DNS, SSL chain, domain expiry, Docker, ping, heartbeat and blacklist monitoring — all from a distributed network of 12 global regions.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>ğŸ”” Instant, multi-channel alerts</h3>
+      <h3>🔔 Instant, multi-channel alerts</h3>
       <p>Get notified the moment something goes down through Email, Slack, Discord, Telegram, Microsoft Teams, Google Chat, Mattermost, WhatsApp, Ntfy, Gotify, Pushover, PagerDuty, Opsgenie or Webhooks.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>ğŸ›Ÿ Branded status pages</h3>
-      <p>Public, multilingual status pages with custom domains, themes and components â€” keep users informed with clear incident updates and uptime history.</p>
+      <h3>🛟 Branded status pages</h3>
+      <p>Public, multilingual status pages with custom domains, themes and components — keep users informed with clear incident updates and uptime history.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>ğŸŒ Global perspective</h3>
+      <h3>🌍 Global perspective</h3>
       <p>Simultaneous checks from multiple regions separate real outages from regional blips and reveal latency trends before they become incidents.</p>
     </td>
   </tr>
@@ -45,10 +45,10 @@
 
 | | |
 |---|---|
-| **Product** | [Features](https://uptropic.com/features) Â· [Pricing & Plans](https://uptropic.com/plans) Â· [Demo status page](https://uptropic.com/status/demo) |
-| **Monitoring** | [Uptime Monitoring](https://uptropic.com/uptime-monitoring) Â· [Website Monitoring](https://uptropic.com/website-monitoring) Â· [API Monitoring](https://uptropic.com/api-monitoring) Â· [Status Pages](https://uptropic.com/status-pages) |
-| **Resources** | [Documentation](https://uptropic.com/docs) Â· [Help Center](https://uptropic.com/help) Â· [Blog](https://uptropic.com/blog) Â· [Changelog](https://uptropic.com/changelog) Â· [Free Tools](https://uptropic.com/tools) |
-| **Company** | [About](https://uptropic.com/about) Â· [Tech Stack](https://uptropic.com/tech-stack) Â· [Trust Center](https://uptropic.com/trust) Â· [Contact](https://uptropic.com/contact) |
+| **Product** | [Features](https://uptropic.com/features) · [Pricing & Plans](https://uptropic.com/plans) · [Demo status page](https://uptropic.com/status/demo) |
+| **Monitoring** | [Uptime Monitoring](https://uptropic.com/uptime-monitoring) · [Website Monitoring](https://uptropic.com/website-monitoring) · [API Monitoring](https://uptropic.com/api-monitoring) · [Status Pages](https://uptropic.com/status-pages) |
+| **Resources** | [Documentation](https://uptropic.com/docs) · [Help Center](https://uptropic.com/help) · [Blog](https://uptropic.com/blog) · [Changelog](https://uptropic.com/changelog) · [Free Tools](https://uptropic.com/tools) |
+| **Company** | [About](https://uptropic.com/about) · [Tech Stack](https://uptropic.com/tech-stack) · [Trust Center](https://uptropic.com/trust) · [Contact](https://uptropic.com/contact) |
 
 ## Engineering
 
@@ -64,17 +64,17 @@ Built with a modern, type-safe stack:
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
 </p>
 
-[See the full tech stack â†’](https://uptropic.com/tech-stack)
+[See the full tech stack →](https://uptropic.com/tech-stack)
 
 ## Connect with us
 
-- ğŸŒ [uptropic.com](https://uptropic.com)
-- âœ‰ï¸ [info@uptropic.com](mailto:info@uptropic.com)
-- ğŸ’¬ [WhatsApp â€” +90 850 255 02 04](https://wa.me/908502550204)
-- ğŸ’¼ [LinkedIn](https://www.linkedin.com/company/uptropic)
-- ğŸ“¸ [Instagram](https://www.instagram.com/uptropiccom/)
+- 🌐 [uptropic.com](https://uptropic.com)
+- ✉️ [info@uptropic.com](mailto:info@uptropic.com)
+- 💬 [WhatsApp — +90 850 255 02 04](https://wa.me/908502550204)
+- 💼 [LinkedIn](https://www.linkedin.com/company/uptropic)
+- 📸 [Instagram](https://www.instagram.com/uptropiccom/)
 
 <div align="center">
   <br />
-  <sub>ğŸ¦¥ Continuous monitoring, instant notifications â€” so you can sleep soundly.</sub>
+  <sub>🦥 Continuous monitoring, instant notifications — so you can sleep soundly.</sub>
 </div>
